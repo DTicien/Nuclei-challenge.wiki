@@ -1,1 +1,1 @@
-[[results/1_visu_image_monocanal.png]]
+[[results/images/1_visu_image_monocanal.png]]
