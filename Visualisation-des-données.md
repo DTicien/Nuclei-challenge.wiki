@@ -1,1 +1,1 @@
-[[results/images/1_visu_image_monocanal.png]]
+![](https://raw.githubusercontent.com/DTicien/Nuclei-challenge/master/results/images/1_visu_image_monocanal.png)
